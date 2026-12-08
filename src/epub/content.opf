@@ -38,21 +38,21 @@
 		<meta property="file-as" refines="#fulltitle">Representative Men</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Napoleon I, Emperor of the French, 1769-1821</dc:subject>
-		<dc:subject id="subject-2">Plato</dc:subject>
-		<dc:subject id="subject-3">Shakespeare, William, 1564-1616</dc:subject>
-		<dc:subject id="subject-4">Goethe, Johann Wolfgang von, 1749-1832</dc:subject>
-		<dc:subject id="subject-5">Montaigne, Michel de, 1533-1592</dc:subject>
-		<dc:subject id="subject-6">Swedenborg, Emanuel, 1688-1772</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Plato</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Shakespeare, William, 1564-1616</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Goethe, Johann Wolfgang von, 1749-1832</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Montaigne, Michel de, 1533-1592</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Swedenborg, Emanuel, 1688-1772</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
 		<meta property="schema:genre">Nonfiction</meta>
